@@ -5,6 +5,7 @@
   <img src="https://img.shields.io/badge/license-MIT-green.svg">
   <img src="https://img.shields.io/badge/technology-Flask%20%2B%20Vanilla%20JS-blue.svg">
   <img src="https://img.shields.io/badge/docker-ready-blue.svg">
+  <a href="https://github.com/Chenghao999/icon-library/stargazers"><img src="https://img.shields.io/github/stars/Chenghao999/icon-library.svg" alt="GitHub stars"></a>
 </p>
 
 ## Project Introduction
